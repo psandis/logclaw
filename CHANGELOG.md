@@ -5,6 +5,13 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.2] - 2026-12-08
+
+### Changed
+
+- Updated dependencies to their latest versions: @types/node 22.20.5 to 26.6.11, vitest 5.1.1 to 5.1.2. `pnpm audit` reports no known vulnerabilities (was 1).
+- Default Anthropic model is now `claude-sonnet-5-5` (was `claude-sonnet-4-20250514`) in `data/defaults.jsonc`, `.env.example` and the README. The OpenAI default is unchanged.
+
 ## [0.3.1] - 2026-11-21
 
 ### Added

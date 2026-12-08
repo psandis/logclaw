@@ -355,7 +355,7 @@ Supported variables:
 | `OPENAI_MODEL` | OpenAI model id, defaults to `gpt-4.1-mini` |
 | `ANTHROPIC_API_KEY` | enables Anthropic-backed summaries |
 | `CLAUDE_API_KEY` | alias for `ANTHROPIC_API_KEY` |
-| `ANTHROPIC_MODEL` | Anthropic model id, defaults to `claude-sonnet-4-20250514` |
+| `ANTHROPIC_MODEL` | Anthropic model id, defaults to `claude-sonnet-5-5` |
 | `CLAUDE_MODEL` | alias for `ANTHROPIC_MODEL` |
 
 These variable names, the default models, and the endpoints are set under `ai.providers` in the config. Without `LOGCLAW_AI_PROVIDER`, the first provider with a key set is used, in config order.

@@ -415,7 +415,7 @@
         "apiVersion": "2023-06-01",
         "apiKeyEnv": ["ANTHROPIC_API_KEY", "CLAUDE_API_KEY"],
         "modelEnv": ["ANTHROPIC_MODEL", "CLAUDE_MODEL"],
-        "defaultModel": "claude-sonnet-4-20250514"
+        "defaultModel": "claude-sonnet-5-5"
       }
     },
 
